@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_multiple_regression",
+  "source_file": "Multiple_regression.sas",
+  "source_blob_sha": "ad03e1ee50e51ac496f0addc93700ebc31138d69",
+  "source_commit": "93f54e6bb351d14277ce723e49c0a1a88fa6f358",
+  "notes": "Two PROC REG body-fat models; the STAT1.bodyfat2 table is replaced by 40 sample rows in autoexec and the libname path is relative."
+}

@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_plot_interaction",
+  "source_file": "Plot_interection.sas",
+  "source_blob_sha": "59dfbfae4660443c6f8128cdd406709d7d333258",
+  "source_commit": "93f54e6bb351d14277ce723e49c0a1a88fa6f358",
+  "notes": "SGPLOT vline plus GLM interaction model; 48 sample drug rows in autoexec, relative libname path."
+}

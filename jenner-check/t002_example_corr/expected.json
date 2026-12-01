@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-12-01T18:15:56.204128Z",
+  "_captured_run_id": "r_51dfc6b4115d4769a7015a56c45bdb80",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set STAT1.BODYFAT2 has 40 observations and 14 variables.",
+    "NOTE: PROC CORR data=STAT1.BODYFAT2"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

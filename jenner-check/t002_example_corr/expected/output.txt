@@ -1,0 +1,58 @@
+                                    Correlations and Scatter Plots with PctBodyFat2                                    1
+                                                                                   18:15 Tuesday, December 1, 2026
+
+                                                   The CORR Procedure
+
+       1  With Variables:  PctBodyFat2
+      10       Variables:  Age      Weight   Height   Neck     Chest    Abdomen  Hip      Thigh    Knee     Ankle
+
+
+                                                   Simple Statistics
+
+                   Variable            N        Mean     Std Dev         Sum     Minimum     Maximum
+
+                   PctBodyFat2        40    16.10000     5.57632   644.00000     6.00000    26.60000
+                   Age                40    44.25000    12.77768        1770    23.00000    69.00000
+                   Weight             40   174.66250    25.82210        6987    97.30000   218.30000
+                   Height             40    70.52375     3.14193        2821    64.98000    79.62000
+                   Neck               40    38.37750     2.25599        1535    33.20000    42.50000
+                   Chest              40   100.91250     7.97133        4036    86.70000   119.90000
+                   Abdomen            40    89.39750     7.62696        3576    71.20000   105.40000
+                   Hip                40    98.32750     5.97988        3933    87.60000   111.70000
+                   Thigh              40    60.35500     3.88290        2414    46.30000    69.00000
+                   Knee               40    37.76250     2.16531        1511    32.10000    42.10000
+                   Ankle              40    23.29000     1.78092   931.60000    19.60000    26.40000
+
+
+                                                       Pearson Correlation Coefficients, N = 40
+                                                              Prob > |r| under H0: Rho=0
+
+PctBodyFat2       Abdomen           Age        Height         Thigh        Weight         Ankle         Chest          Knee           Hip          Neck
+                  0.81167       0.31445       0.25018       0.17991       0.15823      -0.12577      -0.08861       0.01954       0.01909      -0.00100
+                   <.0001        0.0481        0.1195        0.2666        0.3295        0.4394        0.5866        0.9048        0.9069        0.9951
+
+                                    Correlations and Scatter Plots with PctBodyFat2                                    2
+                                                                                   18:15 Tuesday, December 1, 2026
+
+                                                   The CORR Procedure
+
+                                      1  With Variables:  PctBodyFat2
+                                      3       Variables:  Biceps   Forearm  Wrist
+
+
+                                                   Simple Statistics
+
+                   Variable            N        Mean     Std Dev         Sum     Minimum     Maximum
+
+                   PctBodyFat2        40    16.10000     5.57632   644.00000     6.00000    26.60000
+                   Biceps             40    31.92500     2.60214        1277    26.50000    37.10000
+                   Forearm            40    29.03500     1.54132        1161    25.70000    31.90000
+                   Wrist              40    18.20500     1.00280   728.20000    16.10000    20.30000
+
+
+                                       Pearson Correlation Coefficients, N = 40
+                                              Prob > |r| under H0: Rho=0
+
+                                 PctBodyFat2       Forearm         Wrist        Biceps
+                                                  -0.11948      -0.06131       0.04147
+                                                    0.4627        0.7071        0.7994

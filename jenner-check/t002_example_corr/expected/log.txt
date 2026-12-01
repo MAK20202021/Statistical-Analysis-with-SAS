@@ -1,0 +1,66 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          /* sample rows standing in for the STAT1 library table */
+5          libname STAT1 base ".";
+NOTE: Library STAT1 assigned path=..
+6          data STAT1.bodyfat2;
+7              input PctBodyFat2 Age Weight Height Neck Chest Abdomen Hip Thigh Knee Ankle Biceps Forearm Wrist;
+8              datalines;
+49             ;
+50         run;
+NOTE: DATA STAT1.BODYFAT2
+
+NOTE: Processing inline DATALINES (40 lines)
+
+NOTE: The data set STAT1.BODYFAT2 has 40 observations and 14 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+51
+52         libname STAT1 base ".";
+NOTE: Library STAT1 assigned path=..
+53
+54         %let interval1=Age Weight Height Neck Chest Abdomen Hip Thigh Knee Ankle;
+55         %let interval2= Biceps Forearm Wrist;
+56         %let interval3= Abdomen Chest Hip Weight Thigh;
+57
+58         ods graphics/ reset=all imagemap;
+NOTE: ODS Graphics settings reset to defaults.
+NOTE: ODS Graphics image-name index reset.
+NOTE: ODS Graphics is ON (format=SVG).
+59         proc corr data=STAT1.bodyfat2 rank
+60         		  plots(only)=scatter(nvar=all ellipse=none);
+61         	var &interval1;
+62         	with PctBodyFat2;
+63         	title "Correlations and Scatter Plots with PctBodyFat2";
+64         run;
+NOTE: PROC CORR data=STAT1.BODYFAT2
+
+NOTE: ODS plot written: ./ods_output/corr_scatterplot.svg
+NOTE: ODS plot written: ./ods_output/corr_scatterplot1.svg
+NOTE: ODS plot written: ./ods_output/corr_scatterplot2.svg
+NOTE: ODS plot written: ./ods_output/corr_scatterplot3.svg
+NOTE: ODS plot written: ./ods_output/corr_scatterplot4.svg
+NOTE: ODS plot written: ./ods_output/corr_scatterplot5.svg
+NOTE: ODS plot written: ./ods_output/corr_scatterplot6.svg
+NOTE: ODS plot written: ./ods_output/corr_scatterplot7.svg
+NOTE: ODS plot written: ./ods_output/corr_scatterplot8.svg
+NOTE: ODS plot written: ./ods_output/corr_scatterplot9.svg
+65
+66         proc corr data=STAT1.bodyfat2 rank
+67         		  plots(only)=scatter(nvar=all ellipse=none);
+68         	var &interval2;
+69         	with PctBodyFat2;
+70         	title "Correlations and Scatter Plots with PctBodyFat2";
+71         run;
+NOTE: PROC CORR data=STAT1.BODYFAT2
+
+NOTE: ODS plot written: ./ods_output/corr_scatterplot10.svg
+NOTE: ODS plot written: ./ods_output/corr_scatterplot11.svg
+NOTE: ODS plot written: ./ods_output/corr_scatterplot12.svg
+72
+73         title;
+74         ods graphics off;
+NOTE: ODS Graphics is OFF.
