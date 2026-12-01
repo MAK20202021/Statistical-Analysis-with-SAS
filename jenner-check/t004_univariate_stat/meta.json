@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_univariate_stat",
+  "source_file": "Univariate_stat.sas",
+  "source_blob_sha": "ce789c2ea97d05abab64290b8bd04f24b77c7b3f",
+  "source_commit": "93f54e6bb351d14277ce723e49c0a1a88fa6f358",
+  "notes": "PROC UNIVARIATE histogram and one-sample PROC TTEST; 60 sample normtemp rows in autoexec, relative libname path."
+}

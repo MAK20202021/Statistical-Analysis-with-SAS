@@ -1,0 +1,81 @@
+                                                  Model with Body Fat              18:15 Tuesday, December 1, 2026     1
+
+                                                   The REG Procedure
+                                                     Model: MODEL1                                                      
+                                            Dependent Variable: PctBodyFat2                                             
+
+                                         Number of Observations Read        40
+                                         Number of Observations Used        40
+
+                                                 Analysis of Variance                        
+
+                                                       Sum of      Mean
+                          Source                 DF     Squares    Square   F Value    Pr > F
+                          ---------------  --------  ----------  --------  --------  --------
+                          Model                  13   979.60376  75.35414      8.40    <.0001
+                          Error                  26   233.11624   8.96601                    
+                          Corrected Total        39  1212.72000                              
+
+                               Root MSE             2.99433    R-Square            0.8078
+                               Dependent Mean      16.10000    Adj R-Sq            0.7117
+                               Coeff Var           18.59832
+
+                                                  Parameter Estimates                        
+
+                           Variable         DF   Estimate  Standard Error   t Value  Pr > |t|
+                           ---------  --------  ---------  --------------  --------  --------
+                           Intercept         1  -58.23452        31.26167     -1.86    0.0738
+                           Age               1    0.08450         0.04587      1.84    0.0769
+                           Weight            1    0.05996         0.02027      2.96    0.0065
+                           Height            1    0.11619         0.18562      0.63    0.5368
+                           Neck              1   -0.01690         0.25273     -0.07    0.9472
+                           Chest             1    0.02265         0.07928      0.29    0.7773
+                           Abdomen           1    0.56411         0.06961      8.10    <.0001
+                           Hip               1    0.01267         0.09206      0.14    0.8916
+                           Thigh             1    0.16660         0.13032      1.28    0.2124
+                           Knee              1    0.05001         0.26357      0.19    0.8510
+                           Ankle             1   -0.42747         0.28928     -1.48    0.1515
+                           Biceps            1    0.37175         0.21843      1.70    0.1007
+                           Forearm           1   -0.52353         0.37911     -1.38    0.1790
+                           Wrist             1   -0.00229         0.59873     -0.00    0.9970
+
+
+                                    Model with Body Fat eliminating highest p-value                                    2
+                                                                                   18:15 Tuesday, December 1, 2026
+
+                                                   The REG Procedure
+                                                     Model: MODEL1                                                      
+                                            Dependent Variable: PctBodyFat2                                             
+
+                                         Number of Observations Read        40
+                                         Number of Observations Used        40
+
+                                                 Analysis of Variance                        
+
+                                                       Sum of      Mean
+                          Source                 DF     Squares    Square   F Value    Pr > F
+                          ---------------  --------  ----------  --------  --------  --------
+                          Model                  10   973.56769  97.35677     11.81    <.0001
+                          Error                  29   239.15231   8.24663                    
+                          Corrected Total        39  1212.72000                              
+
+                               Root MSE             2.87169    R-Square            0.8028
+                               Dependent Mean      16.10000    Adj R-Sq            0.7348
+                               Coeff Var           17.83661
+
+                                                  Parameter Estimates                        
+
+                           Variable         DF   Estimate  Standard Error   t Value  Pr > |t|
+                           ---------  --------  ---------  --------------  --------  --------
+                           Intercept         1  -39.67166        19.48701     -2.04    0.0510
+                           Age               1    0.09713         0.04097      2.37    0.0246
+                           Weight            1    0.05958         0.01880      3.17    0.0036
+                           Neck              1   -0.05439         0.22111     -0.25    0.8074
+                           Abdomen           1    0.56323         0.06442      8.74    <.0001
+                           Hip               1    0.00565         0.08372      0.07    0.9467
+                           Thigh             1    0.16180         0.12121      1.33    0.1923
+                           Ankle             1   -0.43962         0.27175     -1.62    0.1165
+                           Biceps            1    0.31980         0.19884      1.61    0.1186
+                           Forearm           1   -0.58547         0.34236     -1.71    0.0979
+                           Wrist             1   -0.02691         0.52491     -0.05    0.9595
+

@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_example_corr",
+  "source_file": "example_corr.sas",
+  "source_blob_sha": "66fcd4716629bac3ca266ac9e43820fa9de0486f",
+  "source_commit": "93f54e6bb351d14277ce723e49c0a1a88fa6f358",
+  "notes": "First two PROC CORR runs with scatter plots; sample bodyfat2 rows in autoexec, relative libname path. The third PROC CORR (out= best=) is not included."
+}

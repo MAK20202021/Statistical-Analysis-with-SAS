@@ -1,0 +1,19 @@
+                                     Testing Whether the Mean Body Temperature=98.6                                    1
+                                                                                   18:15 Tuesday, December 1, 2026
+
+                                                  The TTEST Procedure
+                                                  Variable:  BodyTemp
+
+                                      N      Mean   Std Dev   Std Err   Minimum   Maximum
+                               --------  --------  --------  --------  --------  --------
+                                     60   98.2667    0.7577    0.0978   95.9000     100.1
+
+                                            95% CL Mean                  95% CL Std Dev
+                                   Mean     Lower     Upper   Std Dev     Lower     Upper
+                               --------  --------  --------  --------  --------  --------
+                                98.2667   98.0709   98.4624    0.7577    0.6423    0.9241
+
+                                                    DF   t Value  Pr > |t|
+                                              --------  --------  --------
+                                                    59     -3.41    0.0012
+
